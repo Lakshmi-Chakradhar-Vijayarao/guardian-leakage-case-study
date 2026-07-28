@@ -1,0 +1,15 @@
+{
+  "model": "Mistral-7B-Instruct-v0.2",
+  "quantization": "4-bit NF4 (bitsandbytes)",
+  "n_tqa": 700,
+  "n_halu": 700,
+  "n_tqa_valid": 700,
+  "n_halu_valid": 700,
+  "rouge_threshold": 0.3,
+  "tqa_hall_rate": 0.9385714285714286,
+  "halu_hall_rate": 0.8485714285714285,
+  "hidden_dim": 4096,
+  "n_layers": 32,
+  "max_new_tokens": 100,
+  "llm_labels_generated": false
+}

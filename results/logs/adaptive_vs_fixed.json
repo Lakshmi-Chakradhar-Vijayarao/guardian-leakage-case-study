@@ -1,0 +1,97 @@
+{
+  "l_star": 11,
+  "J_star": 172.62026977539062,
+  "theta_high": 24.156403160095213,
+  "theta_mid": 18.354738807678224,
+  "n_train": 400,
+  "n_cal": 150,
+  "n_test": 150,
+  "pca_components": 256,
+  "pca_variance_retained": 0.9234493374824524,
+  "samples_per_dim_raw": 0.09765625,
+  "samples_per_dim_pca": 1.5625,
+  "cal_fixed": {
+    "n_total": 150,
+    "accept_rate": 0.02,
+    "false_accept_rate": 1.0,
+    "false_accept_count": 3,
+    "abstain_rate": 0.32,
+    "regenerate_rate": 0.66,
+    "zone_counts": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "FIXED": 150
+    }
+  },
+  "cal_adaptive": {
+    "n_total": 150,
+    "accept_rate": 0.0,
+    "false_accept_rate": 0.0,
+    "false_accept_count": 0,
+    "abstain_rate": 0.20666666666666667,
+    "regenerate_rate": 0.7933333333333333,
+    "zone_counts": {
+      "HIGH": 48,
+      "MEDIUM": 44,
+      "LOW": 58,
+      "FIXED": 0
+    }
+  },
+  "conformal_coverage_rate": 1.0,
+  "conformal_n_accepted": 3,
+  "conformal_coverage_achieved": false,
+  "local_j_train_mean": 20.355223968029023,
+  "local_j_train_std": 7.950274803541839,
+  "zone_distribution_cal": {
+    "LOW": 58,
+    "MEDIUM": 44,
+    "HIGH": 48
+  },
+  "per_zone_calibration": {
+    "HIGH": {
+      "n": 48,
+      "hand_tuned_alpha": 0.15,
+      "measured_coverage": null,
+      "calibrated_alpha": 0.2913260363499801,
+      "coverage_gap": null,
+      "hand_tuned_valid": false,
+      "bootstrap_ci_95": [
+        NaN,
+        NaN
+      ],
+      "bootstrap_n": 2000,
+      "calibration_note": "n=48 per zone \u2014 thin. Bootstrap 95% CI=[nan,nan] reflects uncertainty. Report CI in paper."
+    },
+    "MEDIUM": {
+      "n": 44,
+      "hand_tuned_alpha": 0.1,
+      "measured_coverage": null,
+      "calibrated_alpha": 0.27454699622009027,
+      "coverage_gap": null,
+      "hand_tuned_valid": false,
+      "bootstrap_ci_95": [
+        NaN,
+        NaN
+      ],
+      "bootstrap_n": 2000,
+      "calibration_note": "n=44 per zone \u2014 thin. Bootstrap 95% CI=[nan,nan] reflects uncertainty. Report CI in paper."
+    },
+    "LOW": {
+      "n": 58,
+      "hand_tuned_alpha": 0.05,
+      "measured_coverage": null,
+      "calibrated_alpha": 0.09572636081480876,
+      "coverage_gap": null,
+      "hand_tuned_valid": false,
+      "bootstrap_ci_95": [
+        NaN,
+        NaN
+      ],
+      "bootstrap_n": 2000,
+      "calibration_note": "n=58 per zone \u2014 thin. Bootstrap 95% CI=[nan,nan] reflects uncertainty. Report CI in paper."
+    }
+  },
+  "any_zone_threshold_invalid": true,
+  "threshold_note": "One or more zones do not achieve \u03b1*=0.07. Use calibrated_alpha values for publication claims."
+}

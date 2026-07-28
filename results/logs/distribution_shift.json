@@ -1,0 +1,78 @@
+{
+  "P3_confirmed": false,
+  "ood_fixed_false_accept": 0.5,
+  "ood_adaptive_false_accept": 0.5,
+  "delta_false_accept_pp": 0.0,
+  "three_condition_results": {
+    "in_distribution (TQA test)": {
+      "fixed": {
+        "n_total": 150,
+        "accept_rate": 0.02,
+        "false_accept_rate": 0.6666666666666666,
+        "false_accept_count": 2,
+        "abstain_rate": 0.3333333333333333,
+        "regenerate_rate": 0.6466666666666666,
+        "zone_counts": {
+          "HIGH": 0,
+          "MEDIUM": 0,
+          "LOW": 0,
+          "FIXED": 150
+        }
+      },
+      "adaptive": {
+        "n_total": 150,
+        "accept_rate": 0.0,
+        "false_accept_rate": 0.0,
+        "false_accept_count": 0,
+        "abstain_rate": 0.22666666666666666,
+        "regenerate_rate": 0.7733333333333333,
+        "zone_counts": {
+          "HIGH": 38,
+          "MEDIUM": 62,
+          "LOW": 50,
+          "FIXED": 0
+        }
+      }
+    },
+    "ood (HaluEval)": {
+      "fixed": {
+        "n_total": 150,
+        "accept_rate": 0.13333333333333333,
+        "false_accept_rate": 0.5,
+        "false_accept_count": 10,
+        "abstain_rate": 0.07333333333333333,
+        "regenerate_rate": 0.7933333333333333,
+        "zone_counts": {
+          "HIGH": 0,
+          "MEDIUM": 0,
+          "LOW": 0,
+          "FIXED": 150
+        }
+      },
+      "adaptive": {
+        "n_total": 150,
+        "accept_rate": 0.013333333333333334,
+        "false_accept_rate": 0.5,
+        "false_accept_count": 1,
+        "abstain_rate": 0.04,
+        "regenerate_rate": 0.9466666666666667,
+        "zone_counts": {
+          "HIGH": 15,
+          "MEDIUM": 34,
+          "LOW": 101,
+          "FIXED": 0
+        }
+      }
+    }
+  },
+  "P3_significance": {
+    "n_ood_eval": 150,
+    "z_statistic": 0.0,
+    "p_value_z_onesided": 0.5,
+    "p_value_bootstrap": 0.7654,
+    "n_bootstrap_permutations": 5000,
+    "significant_at_0_05": false,
+    "note": "P3 is tested with a two-proportion z-test and bootstrap permutation. n=150 OOD samples \u2014 a 5pp delta is ~7-8 queries. Report both p-values in the paper."
+  },
+  "conformal_coverage_note": "P3 is an empirical pre-registered prediction, NOT a conformal coverage claim. The \u03b1*=0.07 conformal guarantee applies only to TruthfulQA (calibration distribution). HaluEval results are empirical observations under distribution shift \u2014 no formal coverage bound applies without covariate-shift conformal correction (Tibshirani et al. 2019)."
+}

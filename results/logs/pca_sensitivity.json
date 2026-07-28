@@ -1,0 +1,48 @@
+{
+  "l_star": 11,
+  "n_total": 700,
+  "n_train": 400,
+  "n_test": 300,
+  "dims_tested": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "results": {
+    "32": {
+      "d": 32,
+      "samples_per_dim": 12.5,
+      "variance_explained": 0.42032045125961304,
+      "auroc_cv_mean": 0.7811197471922195,
+      "auroc_cv_std": 0.06993368697575722,
+      "auroc_test": 0.6369937188650641
+    },
+    "64": {
+      "d": 64,
+      "samples_per_dim": 6.25,
+      "variance_explained": 0.5543856024742126,
+      "auroc_cv_mean": 0.7872888946237866,
+      "auroc_cv_std": 0.06789729333647668,
+      "auroc_test": 0.634972204172984
+    },
+    "128": {
+      "d": 128,
+      "samples_per_dim": 3.125,
+      "variance_explained": 0.7317245006561279,
+      "auroc_cv_mean": 0.7838568114137956,
+      "auroc_cv_std": 0.07911343395889625,
+      "auroc_test": 0.6379322792578154
+    },
+    "256": {
+      "d": 256,
+      "samples_per_dim": 1.5625,
+      "variance_explained": 0.9248983860015869,
+      "auroc_cv_mean": 0.781618050758904,
+      "auroc_cv_std": 0.07612991442901008,
+      "auroc_test": 0.6186556927297667
+    }
+  },
+  "variance_explained_at_256": 0.9248983860015869,
+  "summary": "PCA sensitivity across dims=[32, 64, 128, 256]. Var explained at d=256: 0.925. Best test AUROC: 0.6379."
+}

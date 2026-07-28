@@ -1,0 +1,60 @@
+{
+  "n_warmup": 20,
+  "n_bench": 500,
+  "components": {
+    "pca_projection": {
+      "name": "1. PCA projection (4096\u2192256d)",
+      "mean_ms": 0.7502154944231734,
+      "median_ms": 0.5748745024902746,
+      "p95_ms": 1.6753089992562307,
+      "p99_ms": 2.427174166368786,
+      "min_ms": 0.49758300883695483,
+      "max_ms": 7.6449160114862025
+    },
+    "faiss_knn_search": {
+      "name": "2. FAISS KNN search (k=50)",
+      "mean_ms": 0.5860930680646561,
+      "median_ms": 0.5740205087931827,
+      "p95_ms": 0.6302228954154997,
+      "p99_ms": 0.7430591786396685,
+      "min_ms": 0.5475000070873648,
+      "max_ms": 1.306334015680477
+    },
+    "local_fisher_j": {
+      "name": "3. Local Fisher J (full)",
+      "mean_ms": 0.7101737498887815,
+      "median_ms": 0.6760414980817586,
+      "p95_ms": 0.978465193475131,
+      "p99_ms": 1.2908421645988708,
+      "min_ms": 0.6313330086413771,
+      "max_ms": 1.5187920071184635
+    },
+    "probe_predict": {
+      "name": "4. Probe predict_proba",
+      "mean_ms": 0.05175822752062231,
+      "median_ms": 0.05208299262449145,
+      "p95_ms": 0.053294045210350305,
+      "p99_ms": 0.055889187788125114,
+      "min_ms": 0.04095799522474408,
+      "max_ms": 0.09166600648313761
+    },
+    "full_route": {
+      "name": "5. Full routing (end-to-end)",
+      "mean_ms": 0.766338859742973,
+      "median_ms": 0.7393539999611676,
+      "p95_ms": 0.947480942704714,
+      "p99_ms": 1.3214245709241366,
+      "min_ms": 0.6651250005234033,
+      "max_ms": 1.5109590021893382
+    }
+  },
+  "routing_mean_ms": 0.766338859742973,
+  "routing_p95_ms": 0.947480942704714,
+  "routing_p99_ms": 1.3214245709241366,
+  "generation_latency_ms": 600.0,
+  "overhead_pct_of_generation": 0.1277231432904955,
+  "pca_components": 256,
+  "k_neighbors": 50,
+  "n_train": 400,
+  "summary": "GUARDIAN routing adds 0.8ms mean / 0.9ms p95 per query. Overhead is 0.1% of Mistral 7B generation latency (600ms). Dominated by FAISS KNN search (0.6ms mean)."
+}

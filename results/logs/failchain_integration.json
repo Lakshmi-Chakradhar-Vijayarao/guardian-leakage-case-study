@@ -1,0 +1,28 @@
+{
+  "T_matrix_qwen": {
+    "correct_to_correct": 0.6552,
+    "correct_to_wrong": 0.3448,
+    "wrong_to_correct": 0.0053,
+    "wrong_to_wrong": 0.9947
+  },
+  "alpha_qwen": 0.9947,
+  "alpha_mistral": null,
+  "alpha_mistral_source": "not_available",
+  "correct_to_wrong_mistral": null,
+  "n_test": 150,
+  "decisions_adaptive_only": {
+    "REGENERATE": 116,
+    "ABSTAIN": 34
+  },
+  "decisions_mode_a_qwen_prior": {
+    "ABSTAIN": 142,
+    "REGENERATE": 8
+  },
+  "decisions_mode_b_mistral_measured": null,
+  "shift_to_abstain_mode_a_pp": 72.0,
+  "shift_to_abstain_mode_b_pp": null,
+  "expected_shift_pp": 34.48,
+  "scaling_law_consistent": null,
+  "scientifically_valid_mode": "neither",
+  "note": "MODE A uses Qwen T matrix applied to Mistral routing \u2014 cross-model assumption, shown for comparison only. MODE B uses measured \u03b1_Mistral and is the only scientifically valid routing result."
+}
