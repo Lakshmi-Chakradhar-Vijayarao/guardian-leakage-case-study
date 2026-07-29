@@ -4,9 +4,8 @@ This repository ships the specific code and result logs needed to independently
 verify Case Study 2 (CV-based layer-selection optimism) from "Not All Leaks
 Are Equal: A Taxonomy and Audit of Label-Information Leakage in Hidden-State
 Hallucination Detection." GUARDIAN itself is a separate, Mistral-7B-based
-reliability-governance project; this repo contains the subset of it relevant
-to that one leakage finding, not the full project (see
-`ORIGINAL_PROJECT_README.md` for GUARDIAN's own full scope).
+reliability-governance project; this repo contains only the subset of it
+relevant to that one leakage finding, not the full project.
 
 ## What to look at to verify the claim
 
